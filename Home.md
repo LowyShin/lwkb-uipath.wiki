@@ -1,4 +1,4 @@
-# UiPath from MS Workflow Foundation. 
+## UiPath from MS Workflow Foundation. 
 
 UiPathはMicrosoft Workflow Foundationから提供したUIとFrameworkを使っているのでほぼ全てがMS Workflow Foundationのそのものと同じです。(例図まで同じのを使ったりState MachineなどのRPA用語も一緒です。)
 なのでUiPathで見つからなかった内容はMS Workflow Foundationから探してもいいと思います。
