@@ -27,6 +27,7 @@ Other Languages
 
 ## RPA Works
 
-### UiPath(Ko)
-
-https://github.com/LowyShin/lwrpa-uip-study/wiki
+* UiPath Study (Ko)
+  * https://github.com/LowyShin/lwrpa-uip-study/wiki
+* UiPath Study (Ja)
+  * https://github.com/LowyShin/lwrpa-uipathstudy/wiki
